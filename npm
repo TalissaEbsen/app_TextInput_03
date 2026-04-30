@@ -1,0 +1,17 @@
+› Installing 2 SDK 54.0.0 compatible native modules and 2 other packages using npm
+> npm install --save run web
+
+added 21 packages, and audited 718 packages in 19s
+
+53 packages are looking for funding
+  run `npm fund` for details
+
+11 moderate severity vulnerabilities
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
